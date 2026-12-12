@@ -1,70 +1,133 @@
-# Getting Started with Create React App
+# Language Translator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based Language Translator application that allows users to translate text between multiple languages using the Microsoft Translator Text API.
+
+## Live Demo
+
+[View Language Translator](https://language-translator-ps593.netlify.app/)
+
+## Overview
+
+Language Translator is a web application built with React.js that provides a simple interface for translating text from one language to another.
+
+Users can select their preferred source and target languages, enter text, and receive the translated output through an external translation API. The application also provides options to swap languages and clear the entered text.
+
+The project demonstrates React state management, API integration, asynchronous JavaScript, and dynamic user interface updates.
+
+## Features
+
+- **Multiple Language Support:** Choose from a wide range of available languages.
+- **Text Translation:** Translate entered text into the selected target language.
+- **Language Switching:** Swap the source and target languages with a single action.
+- **Clear Input:** Remove entered text and reset the translation output.
+- **Dynamic Output:** Display translated text within the application.
+- **Loading Indicator:** Show a loading animation while the translation request is being processed.
+- **Responsive Layout:** Adapt the interface for smaller screen sizes.
+
+## Tech Stack
+
+- **Frontend:** React.js
+- **Programming Language:** JavaScript (ES6+)
+- **Styling:** CSS
+- **API Integration:** Microsoft Translator Text API
+- **API Provider:** RapidAPI
+- **State Management:** React `useState` Hook
+- **Development Environment:** Create React App
+
+## How It Works
+
+1. Select the source language.
+2. Select the target language.
+3. Enter the text you want to translate.
+4. Click the **Translate** button.
+5. The application sends a request to the Microsoft Translator Text API.
+6. The translated text is displayed in the output section.
+
+Users can also swap the selected languages or clear the input to start a new translation.
+
+## Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/pragati-singh-593/language-translator.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd language-translator
+   ```
+
+3. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm start
+   ```
+
+5. Open your browser and visit:
+
+   ```text
+   http://localhost:3000
+   ```
 
 ## Available Scripts
 
-In the project directory, you can run:
+| Command | Description |
+|---|---|
+| `npm start` | Runs the application in development mode |
+| `npm run build` | Creates an optimized production build |
+| `npm test` | Runs the test suite |
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```text
+language-translator/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Translator.js
+│   │   ├── Translator.css
+│   │   └── language.json
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Future Improvements
 
-### `npm test`
+- Move API requests to a secure backend to protect API credentials.
+- Add better error handling for failed translation requests.
+- Implement input validation and character limits.
+- Add a copy-to-clipboard option for translated text.
+- Provide an option to listen to translated text using text-to-speech.
+- Improve accessibility and keyboard navigation.
+- Enhance the user interface for a better mobile experience.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Author
 
-### `npm run build`
+**Pragati Singh**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- GitHub: [pragati-singh-593](https://github.com/pragati-singh-593)
+- Project Repository: [language-translator](https://github.com/pragati-singh-593/language-translator)
